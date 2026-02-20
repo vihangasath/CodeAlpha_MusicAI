@@ -1,0 +1,22 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.DS_Store
+
+# Data & Models (Large Files)
+backend/data/*.mid
+backend/data/*.midi
+backend/data/maestro-v3.0.0/
+*.keras
+*.h5
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.DS_Store
+
+# Misc
+.DS_Store
+.vscode/
